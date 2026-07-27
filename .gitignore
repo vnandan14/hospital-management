@@ -1,0 +1,35 @@
+# Compiled files
+/target/
+*.class
+
+# Local Maven/runtime archives
+/maven/
+/maven.zip
+/*.zip
+
+# Maven wrapper
+/mvnw
+/mvnw.cmd
+/.mvn/
+
+# IDE files
+.settings/
+.classpath
+.project
+.vscode/
+Servers/
+bin/
+*.iml
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Database files
+*.db
+*.sqlite
+
+# OS files
+.DS_Store
+Thumbs.db
